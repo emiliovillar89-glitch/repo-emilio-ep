@@ -33,9 +33,8 @@ body{font-family:Arial,Helvetica,sans-serif}
 
 
 
-/* No internal fills, no CSS-built anatomy: a single illustrated vector silhouette. */
+/* Animated, vector-articulated caravan. JS synchronizes each foot with travel. */
 .dunes{position:absolute;bottom:0;left:-12%;width:124%;height:23px;background:#061a3b;border-radius:54% 66% 0 0/70% 80% 0 0;opacity:.9}
-.caravan{position:absolute;bottom:11px;left:0;width:172px;height:56px;transform:translateX(-172px);animation:journey 8.6s linear 3;pointer-events:none;opacity:0}
-.caravan img{display:block;width:100%;height:100%;object-fit:contain}
-@keyframes journey{0%{transform:translateX(-172px);opacity:0}4%{opacity:1}96%{opacity:1}100%{transform:translateX(306px);opacity:0}}
+.caravan{position:absolute;bottom:11px;left:0;width:172px;height:56px;transform:translateX(-174px);pointer-events:none;opacity:0;will-change:transform}
+.caravan svg{display:block;width:100%;height:100%;overflow:visible}
 @media(prefers-reduced-motion:reduce){.caravan{transform:translateX(64px);opacity:1}}

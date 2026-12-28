@@ -7,3 +7,5 @@ Antes de publicar, confirmar texto, selección, destino y validar el ZIP en Goog
 Revisión 2: logotipo oficial del encabezado de El País (https://www.elpais.com.uy/) en blanco; botón con más espacio y caravana CSS de tres Reyes Magos montados sobre camellos en la cabecera, con recorrido de izquierda a derecha durante 3 pasadas (25,8 s).
 
 Revisión 3: logotipo El País a 68 px de ancho (mitad de la revisión anterior). Caravana de tres siluetas vectoriales monocromáticas; titular, bajada y CTA convertidos a contornos SVG sin fuentes externas. Se utilizaron Liberation Sans (equivalente métrico de Arial) y Noto Serif Italic (sustitución visual de Georgia), fuentes locales.
+
+Revisión 4: caminata articulada de dromedarios, con ciclo de pasos alternados, fase distinta por animal, flexión de patas en dos segmentos, apoyo sincronizado al desplazamiento, balanceo de jinete y movimiento de cola. Dos pasadas de 13,2 s; la animación se pausa en pestañas ocultas y se muestra una postura estática si se solicita movimiento reducido.
