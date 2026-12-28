@@ -4,10 +4,8 @@ body{font-family:Arial,Helvetica,sans-serif}
 .banner{position:relative;width:300px;height:600px;overflow:hidden;background:#082b63;border:1px solid #0a2a5c;display:flex;flex-direction:column}
 .head{height:191px;flex:none;position:relative;text-align:center;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 50% 8%,#1757a2 0%,#0c3975 45%,#071f49 100%);padding:43px 10px 0}
 .head:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:10px;background:#fff;border-radius:50% 50% 0 0/100% 100% 0 0}
-.kicker{color:#f6d480;font-size:10px;font-weight:700;letter-spacing:2.8px;position:relative}
-h1{font-size:39px;line-height:1.08;letter-spacing:-1.7px;margin:9px 0 5px;font-weight:800;position:relative}
-h1 em{font-family:Georgia,serif;color:#ffdf94;font-weight:400}
-.head p{font-size:12px;font-weight:400;letter-spacing:.05px;position:relative;margin:0}
+.hero-copy{width:278px;height:81px;margin:0 auto;position:relative;z-index:1;line-height:0}
+.hero-copy img{width:100%;height:100%;display:block}
 .star{position:absolute;left:calc(50% - 16px);top:6px;width:32px;height:32px;background:linear-gradient(135deg,#fff6ca,#e6ad45 68%,#fff2b5);clip-path:polygon(50% 0,59% 36%,87% 13%,72% 42%,100% 50%,72% 58%,87% 87%,59% 64%,50% 100%,41% 64%,13% 87%,28% 58%,0 50%,28% 42%,13% 13%,41% 36%);filter:drop-shadow(0 0 6px #ffd86e);animation:starshine 2.8s ease-in-out 5}
 .stars i{position:absolute;width:4px;height:4px;background:#ffe8a8;transform:rotate(45deg);opacity:.8;animation:twinkle 2.5s ease-in-out 6}
 .stars i:nth-child(1){top:20px;left:24px}.stars i:nth-child(2){top:66px;left:17px;animation-delay:.6s}.stars i:nth-child(3){top:33px;left:75px;width:2px;height:2px;animation-delay:.3s}.stars i:nth-child(4){top:21px;right:38px;animation-delay:1s}.stars i:nth-child(5){top:51px;right:18px;width:6px;height:6px;animation-delay:.3s}.stars i:nth-child(6){top:103px;right:10px;width:3px;height:3px;animation-delay:.8s}.stars i:nth-child(7){top:139px;left:24px;width:2px;height:2px}.stars i:nth-child(8){top:147px;right:35px;width:2px;height:2px;animation-delay:1s}
@@ -28,35 +26,16 @@ h1 em{font-family:Georgia,serif;color:#ffdf94;font-weight:400}
 .dot.active{background:#1a477f;width:23px}
 .foot{height:125px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;background:linear-gradient(150deg,#0e3978,#071e45);border-top:2px solid #e8bf6a;position:relative}
 .cta{background:linear-gradient(105deg,#f8db96,#edc16c);border-radius:4px;padding:13px 17px;color:#0a2a58;font-size:13px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:12px;box-shadow:0 3px 12px #030d2740}
-.cta span{font-size:22px;line-height:12px}
+.cta img{width:182px;height:19px;display:block}
 .cta:hover,.cta:focus-visible{background:#ffe5ab;outline:2px solid white;outline-offset:2px}
-.brand{width:136px;height:auto;display:block}
+.brand{width:68px;height:auto;display:block}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 
 
-/* A small, cut-paper Epiphany procession. All three silhouettes are HTML/CSS. */
+
+/* No internal fills, no CSS-built anatomy: a single illustrated vector silhouette. */
 .dunes{position:absolute;bottom:0;left:-12%;width:124%;height:23px;background:#061a3b;border-radius:54% 66% 0 0/70% 80% 0 0;opacity:.9}
-.caravan{position:absolute;bottom:12px;left:0;width:172px;height:52px;display:flex;gap:6px;align-items:flex-end;transform:translateX(-172px);animation:journey 8.6s linear 3;pointer-events:none;opacity:0}
+.caravan{position:absolute;bottom:11px;left:0;width:172px;height:56px;transform:translateX(-172px);animation:journey 8.6s linear 3;pointer-events:none;opacity:0}
+.caravan img{display:block;width:100%;height:100%;object-fit:contain}
 @keyframes journey{0%{transform:translateX(-172px);opacity:0}4%{opacity:1}96%{opacity:1}100%{transform:translateX(306px);opacity:0}}
-.camel{--camel:#d5a968;--robe:#f1d49a;position:relative;flex:0 0 52px;height:46px;transform-origin:50% 100%;animation:camel-bob .7s ease-in-out alternate 39}
-.camel:nth-child(2){--camel:#b78b51;--robe:#e4c58a;animation-delay:.2s}
-.camel:nth-child(3){--camel:#f0c985;--robe:#fff0c2;animation-delay:.4s}
-.camel span{display:block;position:absolute}
-.camel .body{left:5px;top:26px;width:34px;height:11px;border-radius:45% 42% 38% 36%;background:var(--camel)}
-.camel .hump{left:12px;top:21px;width:16px;height:12px;border-radius:50% 60% 0 0;transform:rotate(-7deg);background:var(--camel)}
-.camel .saddle{left:11px;top:25px;width:18px;height:9px;background:#a66c3a;border-radius:2px;transform:rotate(-4deg);z-index:1}
-.camel .neck{left:32px;top:14px;width:10px;height:20px;border-radius:55% 30% 45% 20%;transform:rotate(22deg);background:var(--camel)}
-.camel .muzzle{left:37px;top:13px;width:13px;height:7px;border-radius:50% 55% 30% 50%;transform:rotate(12deg);background:var(--camel)}
-.camel .ear{left:37px;top:10px;width:4px;height:5px;transform:rotate(-18deg);border-radius:70% 30% 30% 30%;background:var(--camel)}
-.camel .tail{left:2px;top:28px;width:3px;height:12px;border-radius:3px;background:var(--camel);transform:rotate(28deg);transform-origin:top}
-.camel .leg{top:33px;width:4px;height:12px;background:var(--camel);border-radius:0 0 1px 1px;transform-origin:50% 0;animation:walk .72s ease-in-out alternate 38}
-.camel .leg:after{content:"";position:absolute;bottom:0;left:1px;width:5px;height:2px;border-radius:1px;background:var(--camel)}
-.camel .l1{left:9px;animation-delay:0s}.camel .l2{left:15px;animation-delay:-.36s;opacity:.68}.camel .l3{left:29px;animation-delay:-.36s}.camel .l4{left:35px;opacity:.68}
-.rider{position:absolute;left:14px;top:3px;width:17px;height:26px;z-index:2;transform:rotate(-4deg);transform-origin:50% 100%}
-.rider .headpiece{left:6px;top:5px;width:7px;height:8px;border-radius:50% 50% 45% 45%;background:#d5a968}
-.rider .crown{left:4px;top:0;width:11px;height:7px;background:#ffdd93;clip-path:polygon(0 0,24% 39%,49% 0,76% 39%,100% 0,86% 100%,14% 100%)}
-.rider .robe{left:2px;top:12px;width:14px;height:17px;background:var(--robe);clip-path:polygon(31% 0,67% 0,100% 85%,74% 100%,0 92%,14% 23%)}
-.rider .arm{left:10px;top:13px;width:12px;height:3px;background:var(--robe);transform:rotate(19deg);border-radius:3px}
-@keyframes walk{0%{transform:rotate(-20deg)}100%{transform:rotate(19deg)}}
-@keyframes camel-bob{0%{transform:translateY(0)}100%{transform:translateY(-2px)}}
-@media(prefers-reduced-motion:reduce){.caravan{transform:translateX(67px);opacity:1}}
+@media(prefers-reduced-motion:reduce){.caravan{transform:translateX(64px);opacity:1}}
