@@ -3,3 +3,5 @@ Primera propuesta: seis colecciones en el orden mostrado en «Nuevas Colecciones
 Abrir index.html para previsualizar. Carrusel automático con intervalos de 2,5 segundos, máximo 11 transiciones (27,5 segundos), navegación manual y soporte de movimiento reducido. Todas las salidas usan clickTag configurable, actualmente la portada de Coleccionables El País.
 Fuentes: https://coleccionables.elpais.com.uy/ y las seis correspondientes páginas de colección. Imágenes optimizadas y almacenadas localmente, sin dependencias externas.
 Antes de publicar, confirmar texto, selección, destino y validar el ZIP en Google Ad Manager.
+
+Revisión 2: logotipo oficial del encabezado de El País (https://www.elpais.com.uy/) en blanco; botón con más espacio y caravana CSS de tres Reyes Magos montados sobre camellos en la cabecera, con recorrido de izquierda a derecha durante 3 pasadas (25,8 s).
