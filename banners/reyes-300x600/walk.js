@@ -3,7 +3,7 @@
    so they stay planted in world coordinates until lifted for the next step. */
 (function () {
   const WIDTH = 172, VIEW = 330, START = -174, END = 302;
-  const PASS = 13.2, PASSES = 2, CYCLE = .88, STANCE = .62;
+  const PASS = 22.5, PASSES = 1, CYCLE = .94, STANCE = .68;
   const SPEED = (END - START) / PASS;
   const stride = SPEED / (WIDTH / VIEW) * CYCLE * STANCE;
   const wrap = v => ((v % 1) + 1) % 1;
@@ -15,40 +15,42 @@
     }
     const u = (p - STANCE) / (1 - STANCE);
     const ease = u*u*(3-2*u);
-    return {x: x + stride * (ease-.5), y: 101.7 - 12.0*Math.sin(Math.PI*u), planted: false};
+    return {x: x + stride * (ease-.5), y: 101.7 - 4.6*Math.sin(Math.PI*u), planted: false};
   }
-  function legPath(hx,hy,fx,fy,bend) {
-    // Two articulated segments with a knee/hock solved from the actual foot target.
-    const dx=fx-hx,dy=fy-hy,dist=Math.hypot(dx,dy);
-    const a=21.5,b=22.5;
-    const d=Math.min(dist,a+b-.2);
-    const ux=dx/dist,uy=dy/dist;
-    const between=(a*a-b*b+d*d)/(2*d);
-    const off=Math.sqrt(Math.max(0,a*a-between*between));
-    const kx=hx+ux*between+bend*uy*off;
-    const ky=hy+uy*between-bend*ux*off;
-    const n=(x1,y1,x2,y2) => {const len=Math.hypot(x2-x1,y2-y1);return [-(y2-y1)/len,(x2-x1)/len];};
-    const n1=n(hx,hy,kx,ky),n2=n(kx,ky,fx,fy);
-    const av=[n1[0]+n2[0],n1[1]+n2[1]],m=Math.hypot(...av);
-    const nk=[av[0]/m,av[1]/m];
-    const q=(x,y,nn,w)=>[f(x+nn[0]*w),f(y+nn[1]*w)].join(' ');
-    const h1=q(hx,hy,n1,4.3),h2=q(hx,hy,n1,-4.3);
-    const k1=q(kx,ky,nk,2.35),k2=q(kx,ky,nk,-2.35);
-    const a1=q(fx,fy,n2,1.7),a2=q(fx,fy,n2,-1.7);
-    return `M${h1} Q${f(hx+2)} ${f(hy+10)} ${k1} L${a1} L${f(fx+3.4)} ${f(fy+1.5)} L${f(fx+4.1)} ${f(fy+3.0)} L${f(fx-2.5)} ${f(fy+3.0)} L${a2} L${k2} Q${f(hx-2)} ${f(hy+8)} ${h2}Z`;
+  function legPath(hx,hy,fx,fy,hind) {
+    // A low, relaxed walk: tapered muscular upper legs; nearly straight
+    // forelegs and a gentle S through the rear hock (no deep IK folding).
+    const dx=fx-hx,dy=fy-hy;
+    const lift=101.7-fy;
+    const a={x:hx,y:hy};
+    const b={x:hx+dx*.35+(hind?4.6:-1.15),y:hy+dy*.35};
+    const c={x:hx+dx*.68+(hind?-2.4:-1.4)-lift*.24,y:hy+dy*.68};
+    const d={x:fx,y:fy};
+    const points=[a,b,c,d], widths=hind?[6.3,4.25,2.5,1.65]:[4.7,3.45,2.2,1.65];
+    function edge(i,side){
+      const pre=points[Math.max(0,i-1)],next=points[Math.min(3,i+1)];
+      const ux=next.x-pre.x,uy=next.y-pre.y,len=Math.hypot(ux,uy);
+      const w=widths[i]*side;
+      return {x:points[i].x-uy/len*w,y:points[i].y+ux/len*w};
+    }
+    const L=points.map((_,i)=>edge(i,1)),R=points.map((_,i)=>edge(i,-1));
+    const pt=p=>f(p.x)+' '+f(p.y);
+    const mid=(a,b)=>({x:(a.x+b.x)/2,y:(a.y+b.y)/2});
+    // Rounded silhouette edges, no separate joints or thin line segments.
+    return `M${pt(L[0])} Q${pt(L[1])} ${pt(mid(L[1],L[2]))} Q${pt(L[2])} ${pt(L[3])} L${f(fx-2.8)} ${f(fy+2.45)} Q${f(fx-1)} ${f(fy+3.15)} ${f(fx+4.3)} ${f(fy+3.15)} L${f(fx+4.5)} ${f(fy+1.15)} L${pt(R[3])} Q${pt(R[2])} ${pt(mid(R[2],R[1]))} Q${pt(R[1])} ${pt(R[0])}Z`;
   }
   function pose(seconds, animal) {
     const phase = seconds/CYCLE + animal*.185;
-    const bob = -1.35*Math.cos(phase*Math.PI*4);
-    const sway = 2.2*Math.sin(phase*Math.PI*2);
+    const bob = -.75*Math.cos(phase*Math.PI*4);
+    const sway = 1.35*Math.sin(phase*Math.PI*2);
     const legs = [
-      {x:31,y:68,foot:31,bend:1,offset:.50},
-      {x:71,y:65,foot:71,bend:-1,offset:.56},
-      {x:26,y:68,foot:26,bend:1,offset:0},
-      {x:66,y:65,foot:66,bend:-1,offset:.06}
+      {x:29,y:66,foot:26,hind:true,offset:.50},
+      {x:68,y:65,foot:69,hind:false,offset:.65},
+      {x:25,y:65,foot:24,hind:true,offset:0},
+      {x:66,y:64,foot:66,hind:false,offset:.15}
     ].map(l=>{
       const foot = position(phase+l.offset,l.foot);
-      return {d:legPath(l.x,l.y+bob,foot.x,foot.y,l.bend), ...foot};
+      return {d:legPath(l.x,l.y+bob,foot.x,foot.y,l.hind), ...foot};
     });
     return {legs,body:`translate(0 ${f(bob)})`,rider:`rotate(${f(sway)} 45 48)`,tail:`rotate(${f(sway*1.75)} 20 57)`};
   }
