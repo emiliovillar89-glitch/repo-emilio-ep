@@ -1,0 +1,5 @@
+# Reyes Magos | 300 × 600 px
+Primera propuesta: seis colecciones en el orden mostrado en «Nuevas Colecciones» del sitio oficial, con los logos y fotos de producto publicados allí. Se omitieron precios hasta confirmar la selección y las condiciones comerciales. Para Japón se usa la foto de la primera entrega sin promoción impresa, en lugar de la miniatura de portada con oferta.
+Abrir index.html para previsualizar. Carrusel automático con intervalos de 2,5 segundos, máximo 11 transiciones (27,5 segundos), navegación manual y soporte de movimiento reducido. Todas las salidas usan clickTag configurable, actualmente la portada de Coleccionables El País.
+Fuentes: https://coleccionables.elpais.com.uy/ y las seis correspondientes páginas de colección. Imágenes optimizadas y almacenadas localmente, sin dependencias externas.
+Antes de publicar, confirmar texto, selección, destino y validar el ZIP en Google Ad Manager.
