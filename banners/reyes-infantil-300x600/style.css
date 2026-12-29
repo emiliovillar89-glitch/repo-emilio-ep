@@ -49,7 +49,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 .slide.active .price-badge{opacity:1;transform:scale(1) rotate(-4deg);transition-delay:.25s}
 .slide.leaving .price-badge{opacity:0;transform:scale(.91) rotate(-4deg)}
 
-/* Pack qualification remains separate from the price sticker. */
-.pack-note{width:150px;height:13px;flex:none;margin:-8px 0 -6px;object-fit:contain;opacity:0;transition:opacity .2s ease}
-.slide.active .pack-note{opacity:1;transition-delay:.04s}
-.pack-note + .product{height:calc(100% - 86px)}
+/* Reference below the brand, outside the sticker. */
+.foot-brand{display:flex;flex-direction:column;align-items:center;gap:5px}
+.unit-note{width:130px;height:12px;display:block}
+.unit-note[hidden]{display:none}
