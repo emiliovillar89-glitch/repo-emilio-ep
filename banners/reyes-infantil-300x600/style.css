@@ -17,7 +17,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 .slide.active{visibility:visible;pointer-events:auto;transition:visibility 0s;z-index:2}
 .slide.leaving{z-index:1}
 .collection-logo{width:200px;height:67px;object-fit:contain;flex:none;opacity:0;transform:translateY(-8px) scale(.97);transition:opacity .24s ease,transform .3s ease}
-.product{width:calc(100% - 60px);align-self:flex-start;height:calc(100% - 77px);min-height:0;object-fit:contain;opacity:0;transform:translateX(24px);transition:opacity .29s ease,transform .42s cubic-bezier(.22,.7,.25,1)}
+.product{width:100%;height:calc(100% - 77px);min-height:0;object-fit:contain;opacity:0;transform:translateX(24px);transition:opacity .29s ease,transform .42s cubic-bezier(.22,.7,.25,1)}
 .slide.leaving .collection-logo{transform:translateY(5px) scale(.985)}
 .slide.leaving .product{transform:translateX(-22px)}
 .slide.active .collection-logo{opacity:1;transform:translateY(0) scale(1);transition-delay:.04s}
@@ -45,6 +45,6 @@ body{font-family:Arial,Helvetica,sans-serif}
 @media(prefers-reduced-motion:reduce){.caravan{transform:translateX(64px);opacity:1}}
 
 /* Individual price badges get their own delayed pop-in. */
-.price-badge{position:absolute;bottom:3px;right:11px;width:84px;height:84px;object-fit:contain;opacity:0;transform:scale(.83);transition:opacity .18s ease,transform .28s cubic-bezier(.2,.75,.3,1.18);pointer-events:none}
-.slide.active .price-badge{opacity:1;transform:scale(1);transition-delay:.25s}
-.slide.leaving .price-badge{opacity:0;transform:scale(.91)}
+.price-badge{position:absolute;bottom:3px;right:var(--badge-right,16px);width:86px;height:86px;object-fit:contain;opacity:0;transform:scale(.83) rotate(-7deg);transition:opacity .18s ease,transform .28s cubic-bezier(.2,.75,.3,1.18);pointer-events:none;filter:drop-shadow(0 3px 3px #37265240)}
+.slide.active .price-badge{opacity:1;transform:scale(1) rotate(-4deg);transition-delay:.25s}
+.slide.leaving .price-badge{opacity:0;transform:scale(.91) rotate(-4deg)}

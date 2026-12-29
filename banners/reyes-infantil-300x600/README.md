@@ -2,7 +2,7 @@
 
 Creatividad independiente. La versión anterior no se modifica.
 Fondo de fiesta azul-violeta, estrellas multicolores, tipografía Nunito convertida a curvas SVG, caravana dorada con la caminata aprobada y área blanca para fotos y logos oficiales.
-Los precios por entrega / equivalentes unitarios se verificaron en el sitio oficial el 29/12/2026. En colecciones que aparecen disponibles como pack se indica «c/u en pack»; no implica venta por separado. Stitch: importe total 6986 / 14 entregas = 499.
+Los precios por entrega / equivalentes unitarios se verificaron en el sitio oficial el 29/12/2026. En colecciones que aparecen disponibles como pack se indica «c/u en pack» en la parte superior de la cocarda; no implica venta por separado. Stitch: importe total 6986 / 14 entregas = 499.
 
 | Colección | Unitario UYU | Modalidad | Destino |
 |---|---:|---|---|
@@ -16,3 +16,5 @@ Los precios por entrega / equivalentes unitarios se verificaron en el sitio ofic
 
 El botón Conseguilas acá enlaza a la colección visible; cada clic conserva un clickTag independiente. Carrusel de 2,5 s por slide, navegación manual, 11 transiciones automáticas; imágenes, logos y precio tienen transiciones separadas.
 Abrir index.html para revisar. Validar condiciones comerciales y compatibilidad con Google Ad Manager antes de publicar.
+
+Revisión 2: cocardas coral superpuestas a las fotos, con borde blanco y cifras de mayor tamaño. Sin texto debajo del importe; la aclaración de pack aparece arriba cuando corresponde. Caravana ilustrada a color (túnicas turquesa, rosa y violeta; camellos cálidos) con el mismo motor de caminata aprobado.
