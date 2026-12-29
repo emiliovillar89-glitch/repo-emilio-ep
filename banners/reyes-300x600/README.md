@@ -1,6 +1,6 @@
 # Reyes Magos | 300 × 600 px
 Primera propuesta: seis colecciones en el orden mostrado en «Nuevas Colecciones» del sitio oficial, con los logos y fotos de producto publicados allí. Se omitieron precios hasta confirmar la selección y las condiciones comerciales. Para Japón se usa la foto de la primera entrega sin promoción impresa, en lugar de la miniatura de portada con oferta.
-Abrir index.html para previsualizar. Carrusel automático con intervalos de 2,5 segundos, máximo 11 transiciones (27,5 segundos), navegación manual y soporte de movimiento reducido. Todas las salidas usan clickTag configurable, actualmente la portada de Coleccionables El País.
+Abrir index.html para previsualizar. Carrusel automático con intervalos de 2,5 segundos, máximo 11 transiciones (27,5 segundos), navegación manual y soporte de movimiento reducido. Cada slide dispone de su propio clickTag configurable (clickTag1–clickTag6); tanto el logo, la imagen y el botón llevan a la colección activa.
 Fuentes: https://coleccionables.elpais.com.uy/ y las seis correspondientes páginas de colección. Imágenes optimizadas y almacenadas localmente, sin dependencias externas.
 Antes de publicar, confirmar texto, selección, destino y validar el ZIP en Google Ad Manager.
 
@@ -11,3 +11,5 @@ Revisión 3: logotipo El País a 68 px de ancho (mitad de la revisión anterior)
 Revisión 4: caminata articulada de dromedarios, con ciclo de pasos alternados, fase distinta por animal, flexión de patas en dos segmentos, apoyo sincronizado al desplazamiento, balanceo de jinete y movimiento de cola. Dos pasadas de 13,2 s; la animación se pausa en pestañas ocultas y se muestra una postura estática si se solicita movimiento reducido.
 
 Revisión 5: camellos de andar más pausado, silueta corporal ajustada, cuello curvo y patas de contorno redondeado. Se eliminaron las flexiones extremas de dos segmentos; apoyo casi recto, elevación baja y pasos más cortos. Una pasada de 22,5 s.
+
+Revisión 6: entrada del logo en fundido suave con desplazamiento vertical y del producto en barrido horizontal con un leve desfase. Navegación y CTA enlazan a la página oficial de la colección activa, con seis enlaces verificados.
