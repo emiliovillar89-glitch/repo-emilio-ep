@@ -15,3 +15,13 @@ Revisión 5: camellos de andar más pausado, silueta corporal ajustada, cuello c
 Revisión 6: entrada del logo en fundido suave con desplazamiento vertical y del producto en barrido horizontal con un leve desfase. Navegación y CTA enlazan a la página oficial de la colección activa, con seis enlaces verificados.
 
 Revisión 7: CTA vectorial «Conseguilas acá», conservando las dimensiones y el enlace de la colección activa.
+
+Revisión 8: cocardas institucionales en azul marino y dorado, con precio vectorizado en negrita, sobre la foto; aclaración común gris al pie «*El precio publicado corresponde a una entrega de la colección».
+Precios consultados en el sitio oficial el 29/12/2026 (UYU):
+- botiquin: $270 (por entrega).
+- japon: $330 (por entrega regular).
+- animales: $420 (por entrega).
+- vinilos: $990 (por entrega).
+- mercedes: $520 (por entrega).
+- buenas-noches: $260 (equivalente por entrega).
+Mitos y leyendas de Japón: se usa el precio regular publicado (tomo 2 al 18); el tomo 1 tiene oferta de lanzamiento de $180. Vinilos: $14.850 / 15 = $990. Buenas Noches: $2.600 / 10 = $260, sin implicar venta individual actual. Confirmar disponibilidad y condiciones comerciales antes de publicar.
