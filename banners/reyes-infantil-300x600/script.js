@@ -3,8 +3,6 @@
   const slides = [...document.querySelectorAll('.slide')];
   const dots = document.querySelector('.dots');
   const cta = banner.querySelector('.cta');
-  const unitNote = banner.querySelector('.unit-note:not(.pack)');
-  const packNote = banner.querySelector('.unit-note.pack');
   // Independent configurable destinations, in the same order as the slides.
   const exits = [clickTag1,clickTag2,clickTag3,clickTag4,clickTag5,clickTag6,clickTag7];
   slides.forEach((slide,i) => {
@@ -27,9 +25,6 @@
     const previous = index;
     index = (i + slides.length) % slides.length;
     cta.href = exits[index];
-    const isPack = slides[index].hasAttribute('data-price-pack');
-    unitNote.hidden = isPack;
-    packNote.hidden = !isPack;
     cta.setAttribute('aria-label','Conseguilas acá: '+slides[index].getAttribute('aria-label'));
     slides.forEach((slide,j) => {
       const active = j === index;

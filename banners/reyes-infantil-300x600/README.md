@@ -2,7 +2,7 @@
 
 Creatividad independiente. La versión anterior no se modifica.
 Fondo de fiesta azul-violeta, estrellas multicolores, tipografía Nunito convertida a curvas SVG, caravana dorada con la caminata aprobada y área blanca para fotos y logos oficiales.
-Los precios por entrega / equivalentes unitarios se verificaron en el sitio oficial el 29/12/2026. En colecciones que aparecen disponibles como pack se indica «Precio unitario en pack» debajo del logo de El País; no implica venta por separado. Stitch: importe total 6986 / 14 entregas = 499.
+Los precios por entrega / equivalentes unitarios se verificaron en el sitio oficial el 29/12/2026. Las colecciones disponibles como pack conservan su equivalencia unitaria; el precio informado no implica venta por separado. Stitch: importe total 6986 / 14 entregas = 499.
 
 | Colección | Unitario UYU | Modalidad | Destino |
 |---|---:|---|---|
@@ -22,3 +22,5 @@ Revisión 2: cocardas coral superpuestas a las fotos, con borde blanco y cifras 
 Revisión 3: cocarda únicamente con signo $ y número en negrita, centrados y vectorizados; la condición de pack queda separada de la cocarda.
 
 Revisión 4: referencia gris clara, pequeña y vectorizada debajo del logo El País. Se muestra «Precio unitario» en todos los slides, con «en pack» en las colecciones correspondientes.
+
+Revisión 5: aclaración común «*El precio publicado corresponde a una entrega de la colección», en gris tenue, cuerpo pequeño, separada del logo y anclada al pie.
