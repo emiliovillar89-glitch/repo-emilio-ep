@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+html,body{margin:0;width:300px;height:600px;overflow:hidden;background:#fff}
+body{font-family:Arial,Helvetica,sans-serif}
+.banner{position:relative;width:300px;height:600px;overflow:hidden;background:#373b9b;border:1px solid #303784;display:flex;flex-direction:column}
+.head{height:191px;flex:none;position:relative;text-align:center;overflow:hidden;color:#fff;background:radial-gradient(ellipse at 70% 0%,#6874ec 0%,#4651bf 35%,#34338c 100%);padding:43px 10px 0}
+.head:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:13px;background:#fff;border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero-copy{width:278px;height:81px;margin:0 auto;position:relative;z-index:1;line-height:0}
+.hero-copy img{width:100%;height:100%;display:block}
+.star{position:absolute;left:calc(50% - 16px);top:6px;width:32px;height:32px;background:linear-gradient(135deg,#fff9c5,#ffce4b 68%,#fff2a5);clip-path:polygon(50% 0,59% 36%,87% 13%,72% 42%,100% 50%,72% 58%,87% 87%,59% 64%,50% 100%,41% 64%,13% 87%,28% 58%,0 50%,28% 42%,13% 13%,41% 36%);filter:drop-shadow(0 0 6px #ffd86e);animation:starshine 2.8s ease-in-out 5}
+.stars i{position:absolute;width:9px;height:9px;background:#ffe784;clip-path:polygon(50% 0,60% 36%,100% 38%,69% 62%,78% 100%,50% 77%,22% 100%,31% 62%,0 38%,40% 36%);opacity:.9;animation:twinkle 2.5s ease-in-out 6}
+.stars i:nth-child(1){top:17px;left:25px;width:13px;height:13px;background:#ff99b9}.stars i:nth-child(2){top:66px;left:8px;width:8px;height:8px;background:#8ef5da;animation-delay:.6s}.stars i:nth-child(3){top:30px;left:78px;width:6px;height:6px;background:#ffe777;animation-delay:.3s}.stars i:nth-child(4){top:22px;right:37px;width:12px;height:12px;background:#a7f5df;animation-delay:1s}.stars i:nth-child(5){top:65px;right:9px;width:9px;height:9px;background:#ff9fc2;animation-delay:.3s}.stars i:nth-child(6){top:115px;right:18px;width:7px;height:7px;animation-delay:.8s}.stars i:nth-child(7){top:137px;left:29px;width:8px;height:8px;background:#b6bbff}.stars i:nth-child(8){top:140px;right:35px;width:6px;height:6px;background:#ffb4cf;animation-delay:1s}.stars i:nth-child(9){top:32px;right:92px;width:5px;height:5px;background:#fff6bb}.stars i:nth-child(10){top:106px;left:18px;width:5px;height:5px;background:#ffabca;animation-delay:.4s}
+@keyframes twinkle{0%,100%{opacity:.35;transform:rotate(-10deg) scale(.65)}50%{opacity:1;transform:rotate(10deg) scale(1.2)}}
+@keyframes starshine{0%,100%{transform:scale(.94);opacity:.85}50%{transform:scale(1.05);opacity:1}}
+.catalog{position:relative;flex:1;background:#fff;overflow:hidden}
+.slides{position:absolute;inset:0 0 28px;overflow:hidden;isolation:isolate}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:13px 28px 10px;gap:10px;visibility:hidden;pointer-events:none;transition:visibility 0s linear .48s;text-decoration:none;z-index:0}
+.slide.active{visibility:visible;pointer-events:auto;transition:visibility 0s;z-index:2}
+.slide.leaving{z-index:1}
+.collection-logo{width:200px;height:67px;object-fit:contain;flex:none;opacity:0;transform:translateY(-8px) scale(.97);transition:opacity .24s ease,transform .3s ease}
+.product{width:calc(100% - 60px);align-self:flex-start;height:calc(100% - 77px);min-height:0;object-fit:contain;opacity:0;transform:translateX(24px);transition:opacity .29s ease,transform .42s cubic-bezier(.22,.7,.25,1)}
+.slide.leaving .collection-logo{transform:translateY(5px) scale(.985)}
+.slide.leaving .product{transform:translateX(-22px)}
+.slide.active .collection-logo{opacity:1;transform:translateY(0) scale(1);transition-delay:.04s}
+.slide.active .product{opacity:1;transform:translateX(0);transition-delay:.13s}
+.arrow{position:absolute;z-index:2;top:54%;transform:translateY(-50%);width:28px;height:36px;border:0;border-radius:16px;background:#eef0ff;color:#4448a7;cursor:pointer;display:grid;place-items:center}
+.arrow:after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg);margin-left:-3px}
+.prev{left:7px}.next{right:7px}.prev:after{transform:rotate(135deg);margin-left:3px}
+.arrow:hover,.arrow:focus-visible{background:#d8dcff;outline:2px solid #ffcf53;outline-offset:2px}
+.dots{position:absolute;bottom:11px;left:0;width:100%;display:flex;justify-content:center;gap:5px;align-items:center}
+.dot{border:0;background:#d6dce5;width:9px;height:9px;padding:0;border-radius:10px;cursor:pointer;transition:width .25s,background .25s}
+.dot.active{background:#5256bf;width:23px}
+.foot{height:125px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:17px;background:linear-gradient(150deg,#515dd1,#39318f);border-top:2px solid #ffcf54;position:relative}
+.cta{background:linear-gradient(105deg,#ffe37d,#ffcd50);border-radius:24px;padding:13px 17px;color:#0a2a58;font-size:13px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:12px;box-shadow:0 3px 12px #030d2740}
+.cta img{width:182px;height:19px;display:block}
+.cta:hover,.cta:focus-visible{background:#fff0ac;outline:2px solid white;outline-offset:2px}
+.brand{width:68px;height:auto;display:block}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
+
+
+/* Animated, vector-articulated caravan. JS synchronizes each foot with travel. */
+.dunes{position:absolute;bottom:0;left:-12%;width:124%;height:23px;background:#2f2c74;border-radius:54% 66% 0 0/70% 80% 0 0;opacity:.9}
+.caravan{position:absolute;bottom:11px;left:0;width:172px;height:56px;transform:translateX(-174px);pointer-events:none;opacity:0;will-change:transform}
+.caravan svg{display:block;width:100%;height:100%;overflow:visible}
+@media(prefers-reduced-motion:reduce){.caravan{transform:translateX(64px);opacity:1}}
+
+/* Individual price badges get their own delayed pop-in. */
+.price-badge{position:absolute;bottom:3px;right:11px;width:84px;height:84px;object-fit:contain;opacity:0;transform:scale(.83);transition:opacity .18s ease,transform .28s cubic-bezier(.2,.75,.3,1.18);pointer-events:none}
+.slide.active .price-badge{opacity:1;transform:scale(1);transition-delay:.25s}
+.slide.leaving .price-badge{opacity:0;transform:scale(.91)}

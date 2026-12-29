@@ -1,0 +1,18 @@
+# Reyes Magos infantil | 300 × 600 px
+
+Creatividad independiente. La versión anterior no se modifica.
+Fondo de fiesta azul-violeta, estrellas multicolores, tipografía Nunito convertida a curvas SVG, caravana dorada con la caminata aprobada y área blanca para fotos y logos oficiales.
+Los precios por entrega / equivalentes unitarios se verificaron en el sitio oficial el 29/12/2026. En colecciones que aparecen disponibles como pack se indica «c/u en pack»; no implica venta por separado. Stitch: importe total 6986 / 14 entregas = 499.
+
+| Colección | Unitario UYU | Modalidad | Destino |
+|---|---:|---|---|
+| Botiquín de Cuentos | 270 | por entrega | https://coleccionables.elpais.com.uy/coleccion/botiquin-de-cuentos/ |
+| Animales del Mundo | 420 | por entrega | https://coleccionables.elpais.com.uy/coleccion/animales-del-mundo/ |
+| Buenas Noches | 260 | c/u en pack | https://coleccionables.elpais.com.uy/coleccion/buenas-noches/ |
+| Paw Patrol | 499 | por entrega | https://coleccionables.elpais.com.uy/coleccion/paw-patrol/ |
+| Me llamo | 250 | c/u en pack | https://coleccionables.elpais.com.uy/coleccion/me-llamo/ |
+| Stitch | 499 | c/u en pack | https://coleccionables.elpais.com.uy/coleccion/stitch/ |
+| K-POP – Pack 1 | 450 | c/u en pack | https://coleccionables.elpais.com.uy/coleccion/k-pop/ |
+
+El botón Conseguilas acá enlaza a la colección visible; cada clic conserva un clickTag independiente. Carrusel de 2,5 s por slide, navegación manual, 11 transiciones automáticas; imágenes, logos y precio tienen transiciones separadas.
+Abrir index.html para revisar. Validar condiciones comerciales y compatibilidad con Google Ad Manager antes de publicar.
