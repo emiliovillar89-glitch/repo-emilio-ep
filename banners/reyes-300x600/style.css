@@ -45,7 +45,7 @@ body{font-family:Arial,Helvetica,sans-serif}
 @media(prefers-reduced-motion:reduce){.caravan{transform:translateX(64px);opacity:1}}
 
 /* Institutional price sticker, overlaid on product image. */
-.price-badge{position:absolute;bottom:3px;right:var(--badge-right,16px);width:86px;height:86px;object-fit:contain;opacity:0;transform:scale(.83);transition:opacity .18s ease,transform .28s cubic-bezier(.2,.75,.3,1.18);pointer-events:none;filter:drop-shadow(0 3px 3px #09274c40)}
+.price-badge{position:absolute;top:var(--badge-top,85px);right:var(--badge-right,38px);width:86px;height:86px;object-fit:contain;opacity:0;transform:scale(.83);transition:opacity .18s ease,transform .28s cubic-bezier(.2,.75,.3,1.18);pointer-events:none;filter:drop-shadow(0 3px 3px #09274c40)}
 .slide.active .price-badge{opacity:1;transform:scale(1);transition-delay:.25s}
 .slide.leaving .price-badge{opacity:0;transform:scale(.91)}
 /* Discreet common price reference, below the brand. */

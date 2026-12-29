@@ -25,3 +25,5 @@ Precios consultados en el sitio oficial el 29/12/2026 (UYU):
 - mercedes: $520 (por entrega).
 - buenas-noches: $260 (equivalente por entrega).
 Mitos y leyendas de Japón: se usa el precio regular publicado (tomo 2 al 18); el tomo 1 tiene oferta de lanzamiento de $180. Vinilos: $14.850 / 15 = $990. Buenas Noches: $2.600 / 10 = $260, sin implicar venta individual actual. Confirmar disponibilidad y condiciones comerciales antes de publicar.
+
+Se actualizó Animales del Mundo a la primera foto de su galería oficial (libro y figura de oso; https://coleccionables.elpais.com.uy/wp-content/uploads/2026/12/1.jpg), optimizando el margen blanco. Las cocardas se anclan a la esquina superior derecha de cada foto, respetando el logo y los botones de navegación.
