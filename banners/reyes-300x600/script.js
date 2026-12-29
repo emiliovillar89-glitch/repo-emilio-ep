@@ -25,7 +25,7 @@
     const previous = index;
     index = (i + slides.length) % slides.length;
     cta.href = exits[index];
-    cta.setAttribute('aria-label','Descubrí '+slides[index].getAttribute('aria-label'));
+    cta.setAttribute('aria-label','Conseguilas acá: '+slides[index].getAttribute('aria-label'));
     slides.forEach((slide,j) => {
       const active = j === index;
       slide.classList.toggle('leaving',j === previous && j !== index);

@@ -13,3 +13,5 @@ Revisión 4: caminata articulada de dromedarios, con ciclo de pasos alternados, 
 Revisión 5: camellos de andar más pausado, silueta corporal ajustada, cuello curvo y patas de contorno redondeado. Se eliminaron las flexiones extremas de dos segmentos; apoyo casi recto, elevación baja y pasos más cortos. Una pasada de 22,5 s.
 
 Revisión 6: entrada del logo en fundido suave con desplazamiento vertical y del producto en barrido horizontal con un leve desfase. Navegación y CTA enlazan a la página oficial de la colección activa, con seis enlaces verificados.
+
+Revisión 7: CTA vectorial «Conseguilas acá», conservando las dimensiones y el enlace de la colección activa.
